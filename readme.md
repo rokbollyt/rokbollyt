@@ -13,5 +13,5 @@
 - [bublik-tester](https://github.com/rokbollyt/bublik-tester) — инструмент для пентеста майнкрафт серверов с помощью ботов на Rust
 
 <p>
-  <img src="https://ghchart.rshah.org/58a6ff/rokbollyt" alt="contributions" />
+  <img src="https://i.pinimg.com/1200x/58/63/04/586304203fb53e52071ac842f063e7dd.jpg" width="520" alt="banner" />
 </p>
