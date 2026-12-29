@@ -1,6 +1,6 @@
 ### rokboll
 
-пишу серверные штуки под Minecraft, сетевые прокси и инструменты под Linux.
+пишу разные штуки под Minecraft, сетевые протоколы\прокси и инструменты под Linux.
 
 <p>
   <img src="https://skillicons.dev/icons?i=rust,nodejs,linux,git&theme=dark" alt="stack" />
